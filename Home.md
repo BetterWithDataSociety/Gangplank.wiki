@@ -30,3 +30,6 @@ In essence this pushes the level of focus from the class-od-objects (Tables in r
 A quick note as I'm (ian) very guilty of abusing this term. When we're speaking about fingerprints of uploaded documents, what we're really talking about is detecting column headings in CSV files. We're really interested in automatically identifying local variations in datafiles and sharing transformations. Our hope is that by the time Sheffield, Rotherham and Doncaster have all added mappings from their local variations of "Industrial Permits" excel spreadsheets we have started to gather a picture of the different terms used in such files. Our hope is that if someone from Exeter then comes along and tries to upload an industrial permits file, we are able to detect that "This file looks like an industrial permits file", and suggest mappings to the user - in essence reducing the friction of publishing homogeneous data and exploiting a "Network effect" for metadata mappings.
 
 We're also *very* interested in audit logs and information security. Usually, when we discuss fingerprints, we're talking about the "File fingerprints" above. We are, however, very interested in audit logs and user tracking.
+
+
+![V1Flow](https://github.com/BetterWithDataSociety/Gangplank/raw/dev/images/GangplankV1Flow.png)
