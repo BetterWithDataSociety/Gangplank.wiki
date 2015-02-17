@@ -1,6 +1,6 @@
 # What is Gangplank?
 
-This project is a child of the open data community in Sheffield, UK and specifically a project of the [http://betterwithdata.co/ Better with Data Society].
+This project is a child of the open data community in Sheffield, UK and specifically a project of the [[http://betterwithdata.co/] Better with Data Society].
 
 The project initially was borne of three specific observations.
 
